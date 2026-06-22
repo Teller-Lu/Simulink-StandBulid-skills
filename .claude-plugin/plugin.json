@@ -1,0 +1,19 @@
+{
+  "name": "Simulink-StandBuild-skills",
+  "description": "把团队 Simulink 建模规范沉淀成 skill 集合：命名、分层、求解器、模块库等，让 AI 按规矩搭模型。R2016b / R2022b 兼容。",
+  "version": "0.1.0",
+  "author": {
+    "name": "Teller-Lu"
+  },
+  "homepage": "https://github.com/Teller-Lu/Simulink-StandBuild-skills",
+  "repository": "https://github.com/Teller-Lu/Simulink-StandBuild-skills",
+  "license": "MIT",
+  "keywords": [
+    "simulink",
+    "matlab",
+    "model-based-design",
+    "r2022b",
+    "r2016b",
+    "modeling-standards"
+  ]
+}
